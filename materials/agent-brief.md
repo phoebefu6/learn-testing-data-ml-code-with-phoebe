@@ -75,7 +75,7 @@ depth, never a target: never collapse whitespace, dissolve a list into a paragra
   numbers will differ", never invented outputs as if run.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked R is "reported".
-- NEVER "draw" or "draws"; say the mechanism.
+- Describe chance in plain words; say the mechanism.
 - Default to the English word. No Chinese terms are needed on these pages. Station names: quote ids
   (030, 126, 113, 041, 021) or "Pasila railway station"; never type Finnish names with accents.
 - NO CROSS MARKS anywhere: never ✗ ✘ ✕ ❌ × (not even as a multiplication sign: write "x" or "times").
